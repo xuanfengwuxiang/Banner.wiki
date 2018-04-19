@@ -2,6 +2,7 @@ Welcome to the Banner wiki!
 
 How To use
 STEP1:
+
 allprojects {
 		repositories {
 			...
@@ -11,11 +12,13 @@ allprojects {
 
 
 STEP2:
+
 dependencies {
 	        compile 'com.github.xuanfengwuxiang:Banner:1.0'
 	}
 
 STEP3:
+
 mBannerView.setImages(BannerList)
                 .setImageLoader(new GlideImageLoader())
                 .setOnBannerListener(new OnBannerListener() {
